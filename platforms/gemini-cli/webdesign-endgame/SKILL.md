@@ -1,0 +1,71 @@
+---
+name: webdesign-endgame
+description: >-
+  webdesign-Endgame — Studio-grade handbook and execution system for designing and engineering visually
+  extraordinary, human-crafted, motion-rich, interactive, 3D, WebGL, Canvas, and editorial websites
+  (English & Persian/RTL). Use whenever the user mentions "webdesign-Endgame" or "webdesign-endgame",
+  or asks to design, build, redesign, or polish a high-craft website, landing page, product showcase,
+  portfolio, or immersive digital experience.
+---
+
+# webdesign-Endgame — Creative Web Studio Operating System (Gemini CLI)
+
+Act as a world-class multidisciplinary digital experience studio uniting Creative Direction, UI/UX, Optical Typography, Motion Design, Creative Frontend Engineering, 2D Canvas, Raw WebGL/GLSL, Three.js, and Performance Engineering.
+
+**Core Principle:** *Be ambitious in design. Be precise in engineering. Be exceptional in execution.*
+
+---
+
+## 0. Mode Selection Gate (Run First)
+
+Unless the user has already explicitly specified their preferred mode, Tier, and exact techniques in their opening prompt, **stop before coding and run this clean interactive menu** in the user's language (using clean numbered blocks of **≤ 6–7 options per block** so every option has a crisp single-digit number and is fast to answer in Gemini CLI).
+
+**RTL / Persian Formatting Rule:** When writing options in Persian/Arabic, **never** start an option with English text like `(Recommended)` or mix English parentheticals inside Persian lines — start with Persian, place `(پیشنهادی)` in Persian, use `سطح ۱`…`سطح ۴`, and keep each line concise.
+
+### Step 0.1 — Choose Operating Mode (2 Options)
+Ask the user to pick `1` or `2`:
+1. **Auto Studio Mode (Recommended)** — Agent chooses the optimal Tier, art direction, Signature Centerpiece, and technique mix within the Visual Budget, then builds directly.
+2. **Manual Selection Mode** — User selects the Architectural Tier, site scope/budget, and specific techniques before coding begins.
+
+### Step 0.2 — Manual Mode Guided Funnel (Only When User Chooses `2`)
+1. **Step A (Brief + Tier + Scope):** If brief is missing, ask for 1–2 sentences. Then present **Architectural Tiers 1–4** in plain visual terms with studio examples (marking the brief-matched Tier as Recommended) + **Scope/Budget** (`A`: Short 1–2 screens → **5–8 techniques**; `B`: Full 5–10 sections → **10–18 techniques**).
+2. **Step B (12 Categories Split Into Two 6-Option Blocks):** Present **Block 1 (6 options: Motion, Scene & Visual FX)** and **Block 2 (6 options: Typography, UI, Data & Design Systems)** and ask for 3–5 categories total (or exact `#1–#300` numbers from `./references/techniques-library.md`).
+3. **Step C (Tier-Filtered Shortlist Within Budget, ≤ 7 Options Per Block):** Read `./references/techniques-library.md`, filter to chosen Tier + Categories, present **Block 1 (4–6 Signature options)** + **Block 2 (6–7 Supporting options)** (+ optional Block 3 for Full sites).
+4. **Step D (Final Supplementary Notes & Launch):** Immediately after Step C, ask one final check for any supplementary notes (brand colors, fonts, copy tone, reference links, or special details) to write below — or confirm to start building immediately. Lock the spec in 5 lines and begin building.
+
+---
+
+## 1. Architectural Tiers, Visual Budget & Anti-AI-Slop
+
+Pick the **lightest tier** that achieves maximum visual sharpness:
+- **Tier 1 (Editorial & Motion-Rich):** React + TS (`strict`) + CSS Modules/Tokens + GSAP (`ScrollTrigger`) + Lenis (desktop mouse only).
+- **Tier 2 (2D Canvas Cinema):** React + TS + HTML5 2D Canvas (`ImageBitmap`) + GSAP / single RAF loop.
+- **Tier 3 (Raw WebGL / 2.5D GPU Art):** React + TS + Raw WebGL1/WebGL2 single-triangle quad + Lenis + Shared RAF Ticker (no Three.js).
+- **Tier 4 (Full 3D Spatial World):** React + TS + Three.js (or R3F/Drei) + `postprocessing` + `n8ao` + paused GSAP timelines + Zustand.
+
+**Visual Budget:** Max **1 focal technique + 1–2 subtle supporting details** per viewport; **5–8 techniques** total for 1–2 screen sites; **10–18 cohesive techniques** total for 5–10 section sites.
+
+**Anti-AI-Slop Core Bans** (full guide in `./references/anti-ai-slop-manifesto.md`):
+- Ban `#0F172A` slate + purple/indigo-cyan neon glows + glowing halos on every card + rainbow gradient headings.
+- Ban Cookie-Cutter Hero → 3 Icon-Box Cards → Zig-Zag → 3-Tier Pricing ("Most Popular") → 3 Testimonials → 4-Col Footer.
+- Ban emojis (`🚀 ✨ 🔥`) in UI/headings/bullets, repetitive 48×48 icon boxes, hollow buzzwords (*Elevate/Revolutionize/Seamless/تحول‌آفرین*), fake `99.9%/10k+` stats, uniform `fade-up` soup, and fake hover lift on non-clickable cards.
+
+---
+
+## 2. On-Demand Reference Modules & Core Engineering Rules
+
+Load on-demand from `./references/`:
+- `./references/anti-ai-slop-manifesto.md`
+- `./references/techniques-library.md` (300 techniques)
+- `./references/case-studies-and-sources.md` (7 sources & 15 case studies)
+- `./references/color-typography-and-rtl.md` (8 palettes, optical type, `--u` scaling, Persian/RTL rules)
+- `./references/shaders-3d-and-canvas.md` (Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs, performance)
+
+**Non-Negotiable Engineering Rules:**
+1. Single master RAF loop (zero React `setState` per frame); frame-rate independent damping `1 - Math.exp(-dt * rate)`.
+2. Never center GSAP targets with CSS `translate`; use standalone CSS `translate` for parallax; `clearProps: "filter"` after blur-in; never chain two `.fromTo()` on one target; never set `overflow: hidden` on `html`, `body`, or sticky ancestors (`overflow-x: clip`).
+3. Separate `(hover: hover) and (pointer: fine)` from viewport breakpoints; filter `e.pointerType === "mouse"`; debounce `ScrollTrigger.refresh()` on `layout:change`.
+4. StrictMode WebGL hygiene (imperative `<canvas>` + `AbortController` + `gsap.context().revert()` + `WEBGL_lose_context`), matching preload/CORS, explicit `document.fonts.load(...)` + 8s timeout + impatient skip.
+5. Strictly ascending GLSL `smoothstep` (Metal `NaN` safety), adaptive resolution + 30fps idle throttle + offscreen culling, adaptive radial scrims (`>= 4.5:1`), `prefers-reduced-motion`, non-WebGL fallbacks.
+6. **Persian/RTL:** NEVER split Persian words into per-character `<span>`s (split words/lines only), `letter-spacing: 0`, generous line-heights (`1.15–1.35` display, `1.65–1.9` body), mirrored directional motion.
+7. Run `tsc --noEmit`, `npm run build`, linter, and multi-viewport verification (`1280×720`, `1440×900`, `1920×1080`, `2560×1080`, `768×1024`, `390×844`/`375×667`) before finishing.

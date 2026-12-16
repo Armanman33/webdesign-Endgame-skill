@@ -1,0 +1,16 @@
+---
+description: webdesign-Endgame — Studio-grade system for visually extraordinary, human-crafted, motion-rich, 3D, WebGL, Canvas, and editorial websites (English & Persian/RTL). Trigger when user mentions webdesign-Endgame or asks to build/redesign a high-craft website.
+globs:
+alwaysApply: false
+---
+
+# webdesign-Endgame (Cursor Rule)
+
+Follow the complete skill handbook in `.cursor/skills/webdesign-endgame/SKILL.md` and load only the relevant reference manuals from `.cursor/skills/webdesign-endgame/references/`:
+- `anti-ai-slop-manifesto.md`
+- `techniques-library.md` (300 techniques)
+- `case-studies-and-sources.md` (15 studio case studies)
+- `color-typography-and-rtl.md` (8 palettes, optical typography, `--u` scaling, Persian/RTL rules)
+- `shaders-3d-and-canvas.md` (Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs, performance)
+
+Always run **Step 0 (Mode Selection Gate: Auto Studio Mode vs. Manual Selection Mode)** before coding unless the user already specified exact mode, Tier, and techniques. Keep every choice block to **≤ 6–7 options** so every option stays numbered, never start Persian options with English text, and enforce all Anti-AI-Slop and engineering rules strictly.
