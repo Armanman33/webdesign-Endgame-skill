@@ -1,0 +1,41 @@
+{
+  "name": "webdesign-endgame-skill",
+  "version": "2.1.0",
+  "description": "Studio-grade multi-agent skill for extraordinary, anti-AI-slop, motion-rich, 3D, WebGL, Canvas, and editorial websites (English & Persian/RTL).",
+  "type": "module",
+  "bin": {
+    "webdesign-endgame": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "platforms",
+    "references",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "agent-skill",
+    "webdesign",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "windsurf",
+    "copilot",
+    "creative-coding",
+    "webgl",
+    "threejs",
+    "gsap",
+    "persian-rtl"
+  ],
+  "author": "Hamid Reza Bayat",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Armanman33/webdesign-Endgame-skill.git"
+  }
+}
