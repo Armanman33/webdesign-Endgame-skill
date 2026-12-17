@@ -57,7 +57,7 @@ Load on-demand from `./references/`:
 - `./references/anti-ai-slop-manifesto.md` — Human-crafted design manifesto
 - `./references/techniques-library.md` — 300 techniques across 12 categories *(read lines `1–25` Quick Line Index first, then load ONLY the 3–5 relevant category line ranges)*
 - `./references/case-studies-and-sources.md` — 7 sources & 15 studio case studies
-- `./references/color-typography-and-rtl.md` — 8 palettes, optical type, `--u`/tiered scaling, Persian/RTL craft
+- `./references/color-typography-and-rtl.md` — 12 reference palettes (+ bespoke brand palette synthesis), optical type, `--u`/tiered scaling, Persian/RTL craft
 - `./references/shaders-3d-and-canvas.md` — Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs, performance
 
 ---
@@ -66,8 +66,8 @@ Load on-demand from `./references/`:
 
 1. Single master RAF loop (zero React `setState` per frame); frame-rate independent damping `1 - Math.exp(-dt * rate)`.
 2. Never center GSAP targets with CSS `translate`; use standalone CSS `translate` for parallax; always `clearProps: "filter"` after blur-in; never chain two `.fromTo()` on one element; never set `overflow: hidden` on `html`, `body`, or sticky ancestors (`overflow-x: clip`).
-3. Gate cursors/hover masks/parallax on `(hover: hover) and (pointer: fine)`; filter `e.pointerType === "mouse"`; refresh ScrollTrigger & SVG paths on `layout:change`.
+3. Gate cursors/hover masks/parallax on `(hover: hover) and (pointer: fine)`; filter `e.pointerType === "mouse"`; adapt key scene interactions to tap/drag on touch rather than stripping them; refresh ScrollTrigger & SVG paths on `layout:change`.
 4. StrictMode WebGL hygiene (imperative `<canvas>` + `AbortController` + `gsap.context().revert()` + `WEBGL_lose_context`), matching preload/CORS (`as="fetch"` vs `as="image"`), explicit `document.fonts.load(...)` + 8s preloader timeout + impatient skip.
 5. GLSL Metal safety (strictly ascending `smoothstep`, `isnan()` guards), adaptive resolution + 30fps idle throttle + offscreen culling, adaptive radial scrims (`>= 4.5:1`), `prefers-reduced-motion`, non-WebGL fallbacks.
 6. **Persian/RTL:** NEVER split Persian words into per-character `<span>`s (split words/lines only), `letter-spacing: 0`, generous line-heights (`1.15–1.35` display, `1.65–1.9` body), mirrored directional motion.
-7. Run `tsc --noEmit`, `npm run build`, linter, and multi-viewport visual verification (`1280×720`, `1440×900`, `1920×1080`, `2560×1080`, `768×1024`, `390×844`/`375×667`) before finishing.
+7. Zero dead/decorative controls (if an effect is too heavy, ship a lighter working alternative); run `tsc --noEmit`, `npm run build`, linter, and multi-viewport visual verification (`1280×720`, `1440×900`, `1920×1080`, `2560×1080`, `768×1024`, `390×844`/`375×667`) before finishing.

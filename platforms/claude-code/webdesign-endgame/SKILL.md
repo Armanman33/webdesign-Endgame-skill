@@ -123,7 +123,7 @@ Load only the references relevant to the current project:
 1. **Single Master Loop:** Drive Lenis, Canvas/WebGL, springs, and paused GSAP timelines from one shared RAF loop. Zero `setState` inside animation frames.
 2. **Frame-Rate Independence:** Damp values with `k = 1 - Math.exp(-dt * rate)` (`dt` clamped `0..0.1s`).
 3. **Transform & Filter Hygiene:** Never center a GSAP-animated target with its own CSS `translate`; use standalone CSS `translate` for parallax; always `clearProps: "filter"` after blur-in reveals; never chain two `.fromTo()` on one element in a timeline; never set `overflow: hidden` on `html`, `body`, or any sticky ancestor (`overflow-x: clip` instead).
-4. **Input Capability vs. Breakpoints:** Gate cursors/hover masks/parallax on `(hover: hover) and (pointer: fine)`; filter `e.pointerType === "mouse"` on `pointerenter`/`pointerleave`.
+4. **Input Capability vs. Breakpoints:** Gate cursors/hover masks/parallax on `(hover: hover) and (pointer: fine)`; filter `e.pointerType === "mouse"` on `pointerenter`/`pointerleave`; adapt key scene interactions to tap/drag on touch rather than stripping them.
 5. **Dynamic Layout Refresh (`layout:change`):** Debounce `ScrollTrigger.refresh()` and SVG path re-measurement whenever page height changes.
 6. **StrictMode & WebGL Lifecycle:** Under `<StrictMode>`, create WebGL `<canvas>` imperatively in `useEffect`, guard async loads with `AbortController`, revert GSAP via `gsap.context().revert()` (don't return a function inside its callback), and dispose + `WEBGL_lose_context` on cleanup — or omit `<StrictMode>` for singleton engines.
 7. **Preload & CORS Parity:** Match `as="fetch" crossorigin` to `fetch()` and `as="image" crossorigin="anonymous"` to `new Image()`/`TextureLoader`. Set `width`/`height` on all `<img>`.
@@ -133,7 +133,7 @@ Load only the references relevant to the current project:
 11. **Contrast & Scrims:** Radial ink scrims (`isolation: isolate` + `::before` `z-index: -1`) over bright media for >= 4.5:1 contrast.
 12. **Accessibility & Fallbacks:** `prefers-reduced-motion`, non-WebGL fallbacks, modal focus traps (`Esc`), interruptible nav glides, muted opt-in audio.
 13. **RTL / Persian Integrity:** NEVER split Persian/Arabic into per-character `<span>`s (split words/lines only), `letter-spacing: 0`, generous line-heights (`1.15–1.35` display, `1.65–1.9` body), mirrored directional motion.
-14. **Existing Repo Discipline:** Inspect `package.json`, routes, and tokens before editing; preserve existing functionality; no TODO stubs for core UX.
+14. **Real Working Controls & Repo Discipline:** Inspect `package.json`, routes, and tokens before editing; preserve existing functionality; no TODO stubs or dead/decorative controls (if an effect is too heavy, ship a lighter working alternative).
 
 ---
 

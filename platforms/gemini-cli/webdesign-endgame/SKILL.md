@@ -58,14 +58,14 @@ Load on-demand from `./references/`:
 - `./references/anti-ai-slop-manifesto.md`
 - `./references/techniques-library.md` (300 techniques — read lines `1–25` Quick Line Index first, then load ONLY the 3–5 relevant category line ranges)
 - `./references/case-studies-and-sources.md` (7 sources & 15 case studies)
-- `./references/color-typography-and-rtl.md` (8 palettes, optical type, `--u` scaling, Persian/RTL rules)
+- `./references/color-typography-and-rtl.md` (12 reference palettes + bespoke brand palette synthesis, optical type, `--u` scaling, Persian/RTL rules)
 - `./references/shaders-3d-and-canvas.md` (Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs, performance)
 
 **Non-Negotiable Engineering Rules:**
 1. Single master RAF loop (zero React `setState` per frame); frame-rate independent damping `1 - Math.exp(-dt * rate)`.
 2. Never center GSAP targets with CSS `translate`; use standalone CSS `translate` for parallax; `clearProps: "filter"` after blur-in; never chain two `.fromTo()` on one target; never set `overflow: hidden` on `html`, `body`, or sticky ancestors (`overflow-x: clip`).
-3. Separate `(hover: hover) and (pointer: fine)` from viewport breakpoints; filter `e.pointerType === "mouse"`; debounce `ScrollTrigger.refresh()` on `layout:change`.
+3. Separate `(hover: hover) and (pointer: fine)` from viewport breakpoints; filter `e.pointerType === "mouse"`; adapt key scene interactions to tap/drag on touch rather than stripping them; debounce `ScrollTrigger.refresh()` on `layout:change`.
 4. StrictMode WebGL hygiene (imperative `<canvas>` + `AbortController` + `gsap.context().revert()` + `WEBGL_lose_context`), matching preload/CORS, explicit `document.fonts.load(...)` + 8s timeout + impatient skip.
 5. Strictly ascending GLSL `smoothstep` (Metal `NaN` safety), adaptive resolution + 30fps idle throttle + offscreen culling, adaptive radial scrims (`>= 4.5:1`), `prefers-reduced-motion`, non-WebGL fallbacks.
 6. **Persian/RTL:** NEVER split Persian words into per-character `<span>`s (split words/lines only), `letter-spacing: 0`, generous line-heights (`1.15–1.35` display, `1.65–1.9` body), mirrored directional motion.
-7. Run `tsc --noEmit`, `npm run build`, linter, and multi-viewport verification (`1280×720`, `1440×900`, `1920×1080`, `2560×1080`, `768×1024`, `390×844`/`375×667`) before finishing.
+7. Zero dead/decorative controls (if an effect is too heavy, ship a lighter working alternative); run `tsc --noEmit`, `npm run build`, linter, and multi-viewport verification (`1280×720`, `1440×900`, `1920×1080`, `2560×1080`, `768×1024`, `390×844`/`375×667`) before finishing.

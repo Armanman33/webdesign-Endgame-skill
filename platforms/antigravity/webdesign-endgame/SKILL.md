@@ -125,7 +125,7 @@ Load only what the current build needs:
 1. **Single Master Loop:** Drive Lenis, Canvas/WebGL renders, spring physics, and paused GSAP timelines (`tl.progress()`/`tl.time()`) from one shared RAF loop. Never call `setState` per animation frame.
 2. **Frame-Rate Independence:** Damp values with `k = 1 - Math.exp(-dt * rate)` (`dt` clamped `0..0.1s`) so 60Hz, 120Hz, and 144Hz feel identical.
 3. **Transform & Filter Hygiene:** Never center a GSAP-animated element with its own CSS `translate` (center a wrapper `div` instead); use standalone CSS `translate` for parallax; always `clearProps: "filter"` after blur-in reveals (leftover `filter: blur(0px)` breaks `backdrop-filter`); never chain two `.fromTo()` on the same target in one timeline; never put `overflow: hidden` on `html`, `body`, or any sticky ancestor (use `overflow-x: clip`).
-4. **Input Capability vs. Breakpoints:** Gate custom cursors, hover masks, and pointer parallax on `(hover: hover) and (pointer: fine)` — never viewport width. Filter `e.pointerType === "mouse"` on `pointerenter`/`pointerleave`.
+4. **Input Capability vs. Breakpoints:** Gate custom cursors, hover masks, and pointer parallax on `(hover: hover) and (pointer: fine)` — never viewport width. Filter `e.pointerType === "mouse"` on `pointerenter`/`pointerleave`. Adapt key scene interactions to tap/drag on touch rather than stripping them completely.
 5. **Dynamic Layout Refresh (`layout:change`):** Whenever accordions, filters, cart lines, or fonts change page height, debounce `ScrollTrigger.refresh()` and re-measure SVG routes.
 6. **StrictMode & WebGL Lifecycle:** Under `<StrictMode>`, create WebGL `<canvas>` imperatively inside `useEffect`, guard async loads with `AbortController`, revert GSAP with `gsap.context().revert()` (never return a function inside its callback), and dispose resources + `WEBGL_lose_context` on cleanup — or intentionally omit `<StrictMode>` for singleton engines.
 7. **Preload & CORS Parity:** Match `<link rel="preload" as="fetch" crossorigin>` to `fetch()`, and `as="image" crossorigin="anonymous"` to `new Image()`/`TextureLoader`. Always set `width`/`height` on `<img>`.
@@ -135,7 +135,7 @@ Load only what the current build needs:
 11. **Contrast & Scrims:** Place soft radial scrims (`isolation: isolate` + `::before` `z-index: -1`) behind text over bright media to keep >= 4.5:1 contrast.
 12. **Accessibility & Fallbacks:** Full `prefers-reduced-motion` support, non-WebGL CSS/image fallbacks, modal focus traps (`Esc` closes), interruptible nav glides (`wheel`/`touchstart`/`keydown`), opt-in muted sound.
 13. **RTL / Persian Script Integrity:** NEVER split Persian/Arabic words into per-character `<span>`s (breaks cursive joining — split by words/lines only), keep `letter-spacing: 0` on Persian script, use generous line heights (`1.15–1.35` display, `1.65–1.9` body), and mirror directional motion.
-14. **Existing Repo Discipline:** Inspect `package.json`, routes, tokens, and features before editing; never leave TODO stubs for core UX or break existing functionality.
+14. **Real Working Controls & Repo Discipline:** Inspect `package.json`, routes, tokens, and features before editing; never leave TODO stubs or dead/decorative controls that do nothing (if an effect is too expensive, ship a lighter working alternative).
 
 ---
 
