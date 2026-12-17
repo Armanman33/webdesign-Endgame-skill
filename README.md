@@ -64,16 +64,16 @@ Works on **Windows, macOS, and Linux** with zero dependencies (Node.js 18+):
 
 ```bash
 # Interactive installer (pick your AI platform & scope)
-npx github:Armanman33/webdesign-Endgame-skill
+npx --allow-git=all github:Armanman33/webdesign-Endgame-skill
 
 # Direct install examples (non-interactive)
-npx github:Armanman33/webdesign-Endgame-skill --platform antigravity
-npx github:Armanman33/webdesign-Endgame-skill --platform claude-code
-npx github:Armanman33/webdesign-Endgame-skill --platform codex,cursor --scope project
-npx github:Armanman33/webdesign-Endgame-skill --all --scope project
+npx --allow-git=all github:Armanman33/webdesign-Endgame-skill --platform antigravity
+npx --allow-git=all github:Armanman33/webdesign-Endgame-skill --platform claude-code
+npx --allow-git=all github:Armanman33/webdesign-Endgame-skill --platform codex,cursor --scope project
+npx --allow-git=all github:Armanman33/webdesign-Endgame-skill --all --scope project
 ```
 
-*(Supports `--dry-run` to preview destination paths, `--target <dir>` for custom directories, and never overwrites existing `AGENTS.md`, `GEMINI.md`, or `copilot-instructions.md` files unless `--force` is passed.)*
+*(Note: `--allow-git=all` ensures compatibility with `npm 12+`. On older npm versions you can omit `--allow-git=all`. Supports `--dry-run`, `--target <dir>`, and never overwrites existing `AGENTS.md`, `GEMINI.md`, or `copilot-instructions.md` unless `--force` is passed.)*
 
 ---
 
