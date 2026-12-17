@@ -29,7 +29,7 @@ Unless the user has already explicitly specified their preferred mode, Tier, and
 ### Step 0.2 — Manual Mode Guided Funnel (Only When User Chooses Manual Mode)
 1. **Step A (Brief + Tier + Scope):** If brief is missing, ask for 1–2 sentences. Then show all **4 Architectural Tiers** in plain visual terms with examples (tagging the brief-matched Tier as Recommended) + **Scope/Budget** (Short 1–2 screens → **5–8 techniques**; Full 5–10 sections → **10–18 techniques**).
 2. **Step B (12 Categories Split Into Two 6-Option Blocks):** Never place all 12 categories in one list. Show **Block 1 (6 options: Motion, Scene & Visual FX)** and **Block 2 (6 options: Typography, UI, Data & Design Systems)** and ask for 3–5 categories total (or exact `#1–#300` numbers from `./references/techniques-library.md`).
-3. **Step C (Tier-Filtered Shortlist Within Budget, ≤ 7 Options Per Block):** Read `./references/techniques-library.md`, filter to the chosen Tier + Categories, present **Block 1 (4–6 Signature options)** + **Block 2 (6–7 Supporting options)** (+ optional Block 3 for Full sites).
+3. **Step C (Tier-Filtered Shortlist Within Budget, ≤ 7 Options Per Block):** Lazy-read lines `1–25` (`Quick Line Index`) of `./references/techniques-library.md`, then read **only** the `StartLine`–`EndLine` ranges for the selected Categories, filter to the chosen Tier + Categories, and present **Block 1 (4–6 Signature options)** + **Block 2 (6–7 Supporting options)** (+ optional Block 3 for Full sites).
 4. **Step D (Final Supplementary Notes & Launch):** Immediately after Step C, show one final prompt/card asking if the user has any additional notes (brand colors, fonts, copy tone, reference links, or special details) to write below — or confirm to start building immediately. Incorporate any notes, lock the spec in 5 lines, and begin building.
 
 ---
@@ -55,7 +55,7 @@ Read `./references/anti-ai-slop-manifesto.md` before designing. Strictly ban:
 
 Load on-demand from `./references/`:
 - `./references/anti-ai-slop-manifesto.md` — Human-crafted design manifesto
-- `./references/techniques-library.md` — 300 techniques across 12 categories
+- `./references/techniques-library.md` — 300 techniques across 12 categories *(read lines `1–25` Quick Line Index first, then load ONLY the 3–5 relevant category line ranges)*
 - `./references/case-studies-and-sources.md` — 7 sources & 15 studio case studies
 - `./references/color-typography-and-rtl.md` — 8 palettes, optical type, `--u`/tiered scaling, Persian/RTL craft
 - `./references/shaders-3d-and-canvas.md` — Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs, performance

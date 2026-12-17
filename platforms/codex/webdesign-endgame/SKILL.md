@@ -45,7 +45,7 @@ Ask the user to reply with `1` or `2`:
    - Present the 12 categories in **two numbered 6-item groups** (`1–6` Motion/Scene/Visual FX and `1–6` Typography/UI/Data/Systems) and ask the user to pick **3–5 categories total** (or open `./references/techniques-library.md` and send any exact `#1–#300` numbers directly).
 
 3. **Manual Step C — Tier-Filtered Technique Shortlist:**
-   - Read `./references/techniques-library.md` and filter for techniques matching **both** the chosen **Tier** and selected **Categories**.
+   - Use **Lazy Line-Range Reading** on `./references/techniques-library.md`: read lines `1–25` (`Quick Line Index`) first, then read **only** the `StartLine`–`EndLine` ranges for the selected Categories (never load all 360 lines at once), and filter for techniques matching **both** the chosen **Tier** and selected **Categories**.
    - Present compact numbered blocks (**max 6–7 options per block**):
      - **Block 1 (Pick 1):** Signature Centerpiece (4–6 options with `#` IDs).
      - **Block 2 (Pick up to budget):** Supporting Techniques (6–7 options with `#` IDs; add Block 3 of 6–7 options for Full Multi-Section Sites).
@@ -86,7 +86,7 @@ Read `./references/anti-ai-slop-manifesto.md` before designing. Core bans:
 
 Read only the references needed for the current build:
 - **Anti-AI-Slop Manifesto:** `./references/anti-ai-slop-manifesto.md`
-- **300-Technique Master Library:** `./references/techniques-library.md`
+- **300-Technique Master Library:** `./references/techniques-library.md` *(lazy-read lines `1–25` Quick Line Index first, then load ONLY the `StartLine`–`EndLine` ranges for the 3–5 relevant categories)*
 - **7 Sources & 15 Case Studies:** `./references/case-studies-and-sources.md`
 - **Color Palettes, Optical Type, Scaling & Persian/RTL:** `./references/color-typography-and-rtl.md`
 - **Canvas 2D, Raw WebGL/GLSL, Three.js & Performance:** `./references/shaders-3d-and-canvas.md`

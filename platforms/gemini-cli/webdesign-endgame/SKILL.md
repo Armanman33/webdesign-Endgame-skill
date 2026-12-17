@@ -30,7 +30,7 @@ Ask the user to pick `1` or `2`:
 ### Step 0.2 — Manual Mode Guided Funnel (Only When User Chooses `2`)
 1. **Step A (Brief + Tier + Scope):** If brief is missing, ask for 1–2 sentences. Then present **Architectural Tiers 1–4** in plain visual terms with studio examples (marking the brief-matched Tier as Recommended) + **Scope/Budget** (`A`: Short 1–2 screens → **5–8 techniques**; `B`: Full 5–10 sections → **10–18 techniques**).
 2. **Step B (12 Categories Split Into Two 6-Option Blocks):** Present **Block 1 (6 options: Motion, Scene & Visual FX)** and **Block 2 (6 options: Typography, UI, Data & Design Systems)** and ask for 3–5 categories total (or exact `#1–#300` numbers from `./references/techniques-library.md`).
-3. **Step C (Tier-Filtered Shortlist Within Budget, ≤ 7 Options Per Block):** Read `./references/techniques-library.md`, filter to chosen Tier + Categories, present **Block 1 (4–6 Signature options)** + **Block 2 (6–7 Supporting options)** (+ optional Block 3 for Full sites).
+3. **Step C (Tier-Filtered Shortlist Within Budget, ≤ 7 Options Per Block):** Lazy-read lines `1–25` (`Quick Line Index`) of `./references/techniques-library.md`, then read **only** the `StartLine`–`EndLine` ranges for the selected Categories, filter to chosen Tier + Categories, and present **Block 1 (4–6 Signature options)** + **Block 2 (6–7 Supporting options)** (+ optional Block 3 for Full sites).
 4. **Step D (Final Supplementary Notes & Launch):** Immediately after Step C, ask one final check for any supplementary notes (brand colors, fonts, copy tone, reference links, or special details) to write below — or confirm to start building immediately. Lock the spec in 5 lines and begin building.
 
 ---
@@ -56,7 +56,7 @@ Pick the **lightest tier** that achieves maximum visual sharpness:
 
 Load on-demand from `./references/`:
 - `./references/anti-ai-slop-manifesto.md`
-- `./references/techniques-library.md` (300 techniques)
+- `./references/techniques-library.md` (300 techniques — read lines `1–25` Quick Line Index first, then load ONLY the 3–5 relevant category line ranges)
 - `./references/case-studies-and-sources.md` (7 sources & 15 case studies)
 - `./references/color-typography-and-rtl.md` (8 palettes, optical type, `--u` scaling, Persian/RTL rules)
 - `./references/shaders-3d-and-canvas.md` (Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs, performance)

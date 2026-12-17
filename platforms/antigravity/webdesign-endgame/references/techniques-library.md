@@ -2,6 +2,25 @@
 
 Use this library alongside the **Visual Budget Rule** in `SKILL.md` (5–8 techniques for a 1–2 screen showcase, or 10–18 cohesive techniques across a full multi-section site — always keeping at most 1 focal technique + 1–2 supporting details active inside any single viewport).
 
+## Quick Line Index (Lazy-Read Map)
+
+Read lines `1–25` first, then load **only** the `Lines` range for the 3–5 categories relevant to the project (saves ~75–80% tokens vs. reading the full file).
+
+| Cat | Category | Techniques | Lines |
+|---|---|---|---|
+| 1 | Scroll Animations & Scroll Interactions | #1–#26 | 26–54 |
+| 2 | Page Transitions & Visual Transitions | #27–#50 | 55–81 |
+| 3 | Cursor & Mouse Interactions | #51–#75 | 82–109 |
+| 4 | 3D & Spatial Interactions | #76–#99 | 110–136 |
+| 5 | Shaders, Lighting & Visual Effects | #100–#131 | 137–171 |
+| 6 | Typography & Text Animations | #132–#155 | 172–198 |
+| 7 | Micro Interactions & Component Animations | #156–#191 | 199–237 |
+| 8 | Particles, Backgrounds & Ambient Motion | #192–#213 | 238–262 |
+| 9 | Live Data, Dynamic UI & Product Experiences | #214–#236 | 263–288 |
+| 10 | Sound, Immersion & Accessibility | #237–#254 | 289–309 |
+| 11 | Layout, Composition & Visual Design Systems | #255–#272 | 310–330 |
+| 12 | Color, Texture & Surface Design | #273–#300 | 331–360 |
+
 ---
 
 ## CATEGORY 1 — SCROLL ANIMATIONS & SCROLL INTERACTIONS

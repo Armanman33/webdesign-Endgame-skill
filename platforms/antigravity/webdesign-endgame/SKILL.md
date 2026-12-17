@@ -51,7 +51,7 @@ Call `ask_question` with 1 question (2 options):
    - Tell the user they should pick **3–5 categories total** across both blocks (or open [techniques-library.md](./references/techniques-library.md) and reply with any exact `#1–#300` numbers).
 
 3. **Manual Step C — Tier-Filtered Technique Shortlist (≤ 7 Options Per Question):**
-   - Read [techniques-library.md](./references/techniques-library.md) and filter for techniques matching **both** the chosen **Tier** and selected **Categories**.
+   - Use **Lazy Line-Range Reading** on [techniques-library.md](./references/techniques-library.md): read lines `1–25` (`Quick Line Index`) first, then read **only** the `StartLine`–`EndLine` ranges for the selected Categories (never load all 360 lines at once), and filter for techniques matching **both** the chosen **Tier** and selected **Categories**.
    - Call `ask_question` with compact blocks (**max 6–7 options per question** so every option stays numbered):
      - **Q1 (Single-select, 4–6 options):** Signature Centerpiece (include exact `#` IDs).
      - **Q2 (Multi-select, 6–7 options):** Primary Supporting Techniques (include exact `#` IDs).
@@ -113,7 +113,7 @@ Read [anti-ai-slop-manifesto.md](./references/anti-ai-slop-manifesto.md) before 
 
 Load only what the current build needs:
 - **Anti-AI-Slop & Human Craft Manifesto:** [anti-ai-slop-manifesto.md](./references/anti-ai-slop-manifesto.md)
-- **300-Technique Master Library:** [techniques-library.md](./references/techniques-library.md)
+- **300-Technique Master Library:** [techniques-library.md](./references/techniques-library.md) *(lazy-read lines `1–25` Quick Line Index first, then load ONLY the `StartLine`–`EndLine` ranges for the 3–5 relevant categories)*
 - **7 Reference Sources & 15 Studio Case Studies:** [case-studies-and-sources.md](./references/case-studies-and-sources.md)
 - **Color Palettes, Optical Typography, `--u` Scaling & Persian/RTL Rules:** [color-typography-and-rtl.md](./references/color-typography-and-rtl.md)
 - **Canvas 2D, Raw WebGL/GLSL, Three.js, Camera Rigs & Performance:** [shaders-3d-and-canvas.md](./references/shaders-3d-and-canvas.md)
