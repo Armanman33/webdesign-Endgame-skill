@@ -1,6 +1,8 @@
 # Color Systems, Optical Typography, Scaling & RTL Design Rules
 
-## 1. Curated Studio Color Directions
+## 1. Curated Studio Color Directions (12 Reference Archetypes)
+
+> **Reference Archetypes, Not a Rigid Menu:** These 12 palettes are studio reference directions — **not** a closed list. The AI uses them as inspiration/discipline benchmarks and **synthesizes a bespoke brand palette on demand** whenever a project calls for its own color world (always keeping semantic tokens, >= 4.5:1 contrast, and single-accent discipline), or directly applies custom brand colors provided by the user (e.g., in Manual Step D).
 
 Always implement colors as semantic CSS custom properties (`--bg`, `--surface`, `--ink`, `--muted`, `--accent`, `--on-accent`, `--line`). Support block-level mood shifts via `data-theme="..."` remapping instead of duplicating component styles.
 
@@ -12,8 +14,12 @@ Always implement colors as semantic CSS custom properties (`--bg`, `--surface`, 
 | **Optical / Clinical Minimalism** | `#FAFAFA` bg · `#1F2022` ink · `#A4A4A4` muted · `#61A6F6` blue · `#D8FDFF` cyan glow | Med-tech, optics, biotech, precision SaaS | Generous whitespace + hairline borders + sharp single optical accent |
 | **Playful Tactile Editorial** | `#FFF4DA` cream · `#FFFBF0` paper · `#23120B` ink · `#E8371E` tomato · `#FFC93C` yellow · `#1E8E4E` basil | Food, consumer brands, playful commerce | Remap blocks cleanly via `data-theme="tomato"` / `data-theme="yellow"` |
 | **Glacial Frost & Atmospheric Sky** | `#02060B` night · `#609ACA` frost OR `#C8E6FF → #3085D2` sky · `#FFFFFF` · `#D0F24B` lime CTA | AI systems, data platforms, climate/nature tech | Pair atmospheric full-bleed visuals with frosted glass surfaces |
-| **Dark Futuristic** | Deep Navy · Charcoal · Metallic Gray · Ice Blue · Soft White | Developer tools, aerospace, robotics | Controlled specular contrast, avoid rainbow neon clutter |
-| **Bauhaus / Swiss Editorial** | White · Warm Gray · Black · Signal Red · Primary Yellow · Cobalt Blue | Architecture, design studios, modular tools | Strict grid discipline + oversized high-contrast type |
+| **Dark Futuristic** | `#0A101F` deep navy · `#1E293B` charcoal · `#94A3B8` metallic · `#BAE6FD` ice blue | Developer tools, aerospace, robotics | Controlled specular contrast, avoid rainbow neon clutter |
+| **Bauhaus / Swiss Editorial** | `#FFFFFF` white · `#111111` black · `#DC2626` signal red · `#EAB308` yellow · `#2563EB` cobalt | Architecture, design studios, modular tools | Strict grid discipline + oversized high-contrast type |
+| **Organic Earth / Botanical** | `#F5F0E6` linen · `#EAE2D3` clay · `#23261F` olive ink · `#4F6342` moss · `#B86B43` terracotta | Specialty coffee, perfumery, organic fashion, interiors | Tactile matte neutrals with warm botanical ink; zero neon or glossy plastic |
+| **Warm Luxury Editorial** | `#FAF6EF` warm ivory · `#181615` charcoal · `#6E655D` taupe · `#B89352` matte gold | Watches, jewelry, boutique hotels, luxury real estate | Generous negative space + restrained matte gold accents and hairline rules |
+| **Brutalist Monochrome + Acid** | `#F2F2F0` concrete · `#0D0D0D` pitch black · `#737373` steel · `#C6FF00` / `#FF4D00` acid | Creative studios, music, streetwear, art direction | Raw structural grid + stark monochrome contrast punctured by one sharp acid hit |
+| **Clean Light Fintech / Health** | `#F8FAFB` crisp white · `#0F1B1D` deep ink · `#5F7175` slate · `#0D9468` emerald / `#1D4ED8` cobalt | Modern fintech, digital health, clinics, enterprise SaaS | Ultra-legible tabular numerals, crisp surfaces, calm trust-first single accent |
 
 ### Adaptive Radial Contrast Scrim (Over Bright Media / Shaders / Video)
 When typography sits over dynamic video, snow, smoke, or bright 3D highlights, guarantee >= 4.5:1 contrast without muddying the whole frame:

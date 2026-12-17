@@ -6,7 +6,7 @@
 
 ### By the Numbers
 
-Built by distilling **300** high-craft design, motion, shader, and interaction techniques across **12** specialized categories — researched and extracted from **7** leading design platforms and **15** studio-grade benchmark projects (including **7** full end-to-end technical teardowns), organized into **4** architectural rendering tiers and **8** studio color directions, and packaged natively for **6** major AI coding agents.
+Built by distilling **300** high-craft design, motion, shader, and interaction techniques across **12** specialized categories — researched and extracted from **7** leading design platforms and **15** studio-grade benchmark projects (including **7** full end-to-end technical teardowns), organized into **4** architectural rendering tiers and **12** studio color directions, and packaged natively for **6** major AI coding agents.
 
 Currently **live in 2 active production projects** and **tested & validated across multiple local builds** with proven visual and experiential results.
 
@@ -16,11 +16,11 @@ Currently **live in 2 active production projects** and **tested & validated acro
 
 - **Interactive Mode Selection Gate (`Auto Studio Mode` vs. `Manual Selection Mode`):**
   - **Auto:** AI selects the optimal Architectural Tier (1–4), art direction, Signature Centerpiece, and Visual Budget automatically.
-  - **Manual:** Clean, strictly numbered multi-step funnel (Brief + Tier with AI recommendation + Scope/Budget → 12 Categories split cleanly into compact blocks → Tier-filtered numbered technique shortlist → Build).
+  - **Manual:** Clean, strictly numbered 4-step funnel (Brief + Tier with AI recommendation + Scope/Budget → 12 Categories split cleanly into compact blocks → Tier-filtered numbered technique shortlist → Final Supplementary Notes card for custom brand colors, fonts, copy tone, or links → Build).
 - **Anti-AI-Slop Manifesto (`references/anti-ai-slop-manifesto.md`):** Concrete rules banning generic AI dark-slate/purple neon glows, cookie-cutter SaaS layouts, emoji UI, repetitive icon boxes, hollow buzzwords, fake stats, and monotonous fade-ups.
-- **300-Technique Master Library (`references/techniques-library.md`):** 12 categories spanning Scroll, Transitions, Cursor, 3D/Spatial, Shaders/Lighting, Optical Typography, Micro-Interactions, Particles, Live Data, Sound/Accessibility, Layouts, and Surfaces.
+- **300-Technique Master Library (`references/techniques-library.md`):** 12 categories spanning Scroll, Transitions, Cursor, 3D/Spatial, Shaders/Lighting, Optical Typography, Micro-Interactions, Particles, Live Data, Sound/Accessibility, Layouts, and Surfaces — equipped with a **Quick Line Index** for zero-script lazy line-range reading (~78% token savings).
 - **15 Studio Case Studies & 7 Reference Sources (`references/case-studies-and-sources.md`):** Code-inspected architectures (Umbra, Lucent, Liberty, Vibetyper, Alpha.Project, Easylog, Hot Slice) + studio benchmarks.
-- **Color, Optical Typography, Scaling & Persian/RTL Craft (`references/color-typography-and-rtl.md`):** 8 studio palettes, `font-stretch`, `text-box: trim-both`, `--u`/tiered `rem` scaling, `100lvh`/`100dvh` mobile lift, and strict Persian cursive/RTL motion rules.
+- **Adaptive Color System, Optical Typography, Scaling & Persian/RTL Craft (`references/color-typography-and-rtl.md`):** **12 studio reference color directions** used as discipline archetypes (not a rigid menu — the AI adapts them, **synthesizes bespoke brand palettes on demand**, or applies user-supplied brand colors from Step D), plus `font-stretch`, `text-box: trim-both`, `--u`/tiered `rem` scaling, `100lvh`/`100dvh` mobile lift, and strict Persian cursive/RTL motion rules.
 - **Canvas 2D, Raw WebGL/GLSL, Three.js & Performance Manual (`references/shaders-3d-and-canvas.md`):** 4K zero-video crop-zoom, time-decaying brush masks, canvas-sampled real glass, Metal-safe GLSL, Camera Rigs, Fritsch–Carlson felt-speed splines, N8AO/AgX, and adaptive resolution + 30fps idle throttling.
 
 ---
